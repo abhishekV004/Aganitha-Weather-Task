@@ -4,6 +4,9 @@ Weather Now is a simple, responsive weather application built with **ReactJS** t
 
 ---
 
+## 🚀 Live Demo
+- **Live:** [https://aganitha-weather-now.netlify.app](https://aganitha-weather-now.netlify.app)
+
 ## 🚀 Features
 
 - 🌍 **Search by City Name** – Enter any city to get live weather details.  
@@ -20,7 +23,7 @@ Weather Now is a simple, responsive weather application built with **ReactJS** t
 - **Frontend:** ReactJS  
 - **Styling:** Tailwind CSS  
 - **API:** Open-Meteo API ([https://open-meteo.com](https://open-meteo.com))  
-- **Deployment:** CondeSandBox.io
+- **Deployment:** Netlify
 
 ---
 
@@ -82,7 +85,7 @@ console.log(data.current_weather);
   ```bash
   npm run build
   ```  
-- Upload the `/dist` folder to **Render**, **Netlify**, or **Vercel**.  
+- Upload the `/dist` folder to **Netlify**.  
 
 ---
 
